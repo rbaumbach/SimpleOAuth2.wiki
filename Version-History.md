@@ -1,6 +1,7 @@
 ## Version 0.0.3
 
-* Add class methods for -buildWebLoginRequestWithURL:permissionScope in NSURLRequest+SimpleOAuth2, and add class/instance methods for -buildWebLoginRequestWithURL without a permission scope.
+* Add class methods for -buildWebLoginRequestWithURL:permissionScope in NSURLRequest+SimpleOAuth2.
+* Add class/instance methods for -buildWebLoginRequestWithURL without a permission scope.
 
 ## Version 0.0.2
 
@@ -8,4 +9,4 @@
 
 ## Version 0.0.1
 
-* Original Version of SimpleOAuth2
+* Original Version of SimpleOAuth2.
