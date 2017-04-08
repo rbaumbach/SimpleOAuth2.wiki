@@ -1,3 +1,8 @@
+## Version 0.1.0
+
+* Minimum iOS version has been increased to 8.0.
+* Minimum AFNetworking dependency has been increased to ~> 3.0.
+
 ## Version 0.0.3
 
 * Add class methods for `-buildWebLoginRequestWithURL:permissionScope` in NSURLRequest+SimpleOAuth2.
