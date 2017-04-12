@@ -1,6 +1,6 @@
 ## Version 0.1.1
 
-* Carthage support
+* Add Carthage support
 * Minimum AFNetworking dependency has been set to >= 3.0.0
 
 ## Version 0.1.0
