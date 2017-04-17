@@ -1,8 +1,3 @@
-## Version 0.1.1
-
-* Add Carthage support
-* Minimum AFNetworking dependency has been set to >= 3.0.0
-
 ## Version 0.1.0
 
 * Minimum iOS version has been increased to 8.0.
